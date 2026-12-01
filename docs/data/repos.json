@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T09:01:46+00:00",
+ "generated": "2026-12-01T03:11:57+00:00",
  "count": 36,
  "domains": [
   {
@@ -1436,9 +1436,9 @@
   {
    "name": "processlens",
    "domain": "agentic",
-   "size": 1.94,
+   "size": 1.96,
    "stars": 0,
-   "kb": 1045,
+   "kb": 1079,
    "lang": "Python",
    "fork": false,
    "pushed": "2026-11-30",
@@ -1499,7 +1499,7 @@
     0,
     0,
     0,
-    5
+    7
    ]
   },
   {
