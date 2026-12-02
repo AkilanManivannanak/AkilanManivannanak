@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-01T03:11:57+00:00",
+ "generated": "2026-12-02T03:37:40+00:00",
  "count": 36,
  "domains": [
   {
@@ -1436,16 +1436,16 @@
   {
    "name": "processlens",
    "domain": "agentic",
-   "size": 1.96,
+   "size": 2.05,
    "stars": 0,
-   "kb": 1079,
+   "kb": 1232,
    "lang": "Python",
    "fork": false,
-   "pushed": "2026-11-30",
+   "pushed": "2026-12-01",
    "note": "Learn how a company actually runs its processes from the evidence it already has, show the procedure with",
    "url": "https://github.com/AkilanManivannanak/processlens",
    "title": "Processlens",
-   "stack": "Python · Streamlit",
+   "stack": "Python · Claude · Streamlit",
    "created": "2026-11-30",
    "activity": [
     0,
@@ -1499,7 +1499,7 @@
     0,
     0,
     0,
-    7
+    10
    ]
   },
   {
