@@ -252,7 +252,7 @@ mindmap
 <a href="https://github.com/AkilanManivannanak/light-show"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-light-show-dark.svg?v=c359c389" /><img src="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-light-show-light.svg?v=c359c389" alt="Tesla Light Show: Fork of Tesla&#x27;s light-show guide for custom xLights shows on Tesla vehicles." width="32%" /></picture></a>
 </p>
 
-<p align="center"><sub>Every card opens its repository. Sorted automatically from each repo's topics, description and README; new repositories appear here within six hours. Recomputed 05 Dec 2026, 08:29 UTC.</sub></p>
+<p align="center"><sub>Every card opens its repository. Sorted automatically from each repo's topics, description and README; new repositories appear here within six hours. Recomputed 05 Dec 2026, 20:54 UTC.</sub></p>
 <!-- CATALOG:END -->
 
 <br/>
@@ -282,7 +282,7 @@ mindmap
 | Repos carrying a description | 34 / 39 |
 | Primary languages | Python (24), HTML (2), Jupyter Notebook (2), Vue (1), Java (1) |
 
-<sub>Recomputed 05 Dec 2026, 08:29 UTC from the GitHub API.</sub>
+<sub>Recomputed 05 Dec 2026, 20:54 UTC from the GitHub API.</sub>
 <!-- STATS:END -->
 
 <br/>
