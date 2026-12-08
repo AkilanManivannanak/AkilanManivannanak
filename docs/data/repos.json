@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T02:36:05+00:00",
+ "generated": "2026-12-08T19:07:00+00:00",
  "count": 36,
  "domains": [
   {
@@ -594,10 +594,10 @@
    "domain": "agentic",
    "size": 3.1,
    "stars": 0,
-   "kb": 51554,
+   "kb": 51563,
    "lang": "Python",
    "fork": false,
-   "pushed": "2026-11-30",
+   "pushed": "2026-12-08",
    "note": "Prior-authorization operations, end to end: read the documents, catch denials before they happen, submit through any channel, and keep rules and…",
    "url": "https://github.com/AkilanManivannanak/AuthOps",
    "title": "AuthOps",
@@ -655,7 +655,7 @@
     9,
     25,
     1,
-    0
+    1
    ]
   },
   {
@@ -1372,7 +1372,7 @@
    "kb": 976,
    "lang": "Python",
    "fork": false,
-   "pushed": "2026-09-11",
+   "pushed": "2026-12-08",
    "note": "Compound AI hiring platform: five LangGraph agents with semantic retrieval, PII redaction and fallbacks. p95 4.81 ms.",
    "url": "https://github.com/AkilanManivannanak/talentra_copilot",
    "title": "Talentra Copilot",
@@ -1417,7 +1417,7 @@
     0,
     0,
     0,
-    0,
+    11,
     0,
     0,
     0,
