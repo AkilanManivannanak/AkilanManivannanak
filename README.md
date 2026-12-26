@@ -212,7 +212,7 @@ mindmap
 <a href="https://github.com/AkilanManivannanak/ASL-Alphabet-Recognition_A-Z_-Real-Time-Webcam-CNN"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-asl-alphabet-recognition-a-z-real-time-webcam-cnn-dark.svg?v=c34b228f" /><img src="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-asl-alphabet-recognition-a-z-real-time-webcam-cnn-light.svg?v=c34b228f" alt="Real-Time ASL Recognition: Real-time ASL fingerspelling recognition, A to Z, from a webcam feed." width="32%" /></picture></a>
 <a href="https://github.com/AkilanManivannanak/noise-robust-kws-distress-detection"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-noise-robust-kws-distress-detection-dark.svg?v=493e1fb5" /><img src="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-noise-robust-kws-distress-detection-light.svg?v=493e1fb5" alt="Noise-Robust KWS: Distress keyword spotting in noisy cabin audio. 77.0% accuracy at 0 dB SNR from a 0.43 MB model." width="32%" /></picture></a>
 <a href="https://github.com/AkilanManivannanak/Sign-Language-Regonization-using-CNN-Algorithm-with-Meachine-Learning-Techniques-Paper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-sign-language-regonization-using-cnn-algorithm-with-meachine-dark.svg?v=f617ebc3" /><img src="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-sign-language-regonization-using-cnn-algorithm-with-meachine-light.svg?v=f617ebc3" alt="Sign Language to Text: Research paper: a CNN and LSTM pipeline that translates sign-language video into text and audio." width="32%" /></picture></a>
-<a href="https://github.com/AkilanManivannanak/AskmeFirst_Hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-askmefirst-hackathon-dark.svg?v=4b31a8d1" /><img src="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-askmefirst-hackathon-light.svg?v=4b31a8d1" alt="AskmeFirst Hackathon: Most people don&#x27;t know how to talk to AI." width="32%" /></picture></a>
+<a href="https://github.com/AkilanManivannanak/AskmeFirst_Hackathon"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-askmefirst-hackathon-dark.svg?v=7827da21" /><img src="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-askmefirst-hackathon-light.svg?v=7827da21" alt="AskmeFirst Hackathon: Most people don&#x27;t know how to talk to AI." width="32%" /></picture></a>
 <a href="https://github.com/AkilanManivannanak/Image-Classification-using-CNN"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-image-classification-using-cnn-dark.svg?v=f23f9bf8" /><img src="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-image-classification-using-cnn-light.svg?v=f23f9bf8" alt="CIFAR-10 CNN: CNN image classifier trained on CIFAR-10." width="32%" /></picture></a>
 </p>
 
@@ -252,7 +252,7 @@ mindmap
 <a href="https://github.com/AkilanManivannanak/light-show"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-light-show-dark.svg?v=c359c389" /><img src="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-light-show-light.svg?v=c359c389" alt="Tesla Light Show: Fork of Tesla&#x27;s light-show guide for custom xLights shows on Tesla vehicles." width="32%" /></picture></a>
 </p>
 
-<p align="center"><sub>Every card opens its repository. Sorted automatically from each repo's topics, description and README; new repositories appear here within six hours. Recomputed 26 Dec 2026, 17:52 UTC.</sub></p>
+<p align="center"><sub>Every card opens its repository. Sorted automatically from each repo's topics, description and README; new repositories appear here within six hours. Recomputed 26 Dec 2026, 22:26 UTC.</sub></p>
 <!-- CATALOG:END -->
 
 <br/>
@@ -282,7 +282,7 @@ mindmap
 | Repos carrying a description | 34 / 39 |
 | Primary languages | Python (24), HTML (2), Jupyter Notebook (2), Vue (1), Java (1) |
 
-<sub>Recomputed 26 Dec 2026, 17:52 UTC from the GitHub API.</sub>
+<sub>Recomputed 26 Dec 2026, 22:26 UTC from the GitHub API.</sub>
 <!-- STATS:END -->
 
 <br/>
