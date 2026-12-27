@@ -193,7 +193,7 @@ mindmap
 <p align="center"><a href="https://akilanmanivannanak.github.io/AkilanManivannanak/repos.html#cat=rank"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/section-rank-dark.svg?v=0701dd3b" /><img src="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/section-rank-light.svg?v=0701dd3b" alt="Search, retrieval &amp; ranking: 2 repos" width="100%" /></picture></a></p>
 
 <p align="center">
-<a href="https://github.com/AkilanManivannanak/FashionFinder"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-fashionfinder-dark.svg?v=e1ef7eee" /><img src="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-fashionfinder-light.svg?v=e1ef7eee" alt="FashionFinder: Visual search for fashion: CLIP and ResNet18 embeddings indexed in FAISS for Pinterest-style similarity search. Live demo." width="32%" /></picture></a>
+<a href="https://github.com/AkilanManivannanak/FashionFinder"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-fashionfinder-dark.svg?v=49c80d0a" /><img src="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-fashionfinder-light.svg?v=49c80d0a" alt="FashionFinder: Visual search for fashion: CLIP and ResNet18 embeddings indexed in FAISS for Pinterest-style similarity search. Live demo." width="32%" /></picture></a>
 <a href="https://github.com/AkilanManivannanak/two-stage-recommender-als-ranker-api"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-two-stage-recommender-als-ranker-api-dark.svg?v=9e6a8885" /><img src="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-two-stage-recommender-als-ranker-api-light.svg?v=9e6a8885" alt="CineWave: ALS retrieval plus a LightGBM LambdaRank ranker with bandit exploration. NDCG@10 0.1409, +253% over ALS." width="32%" /></picture></a>
 </p>
 
@@ -252,7 +252,7 @@ mindmap
 <a href="https://github.com/AkilanManivannanak/light-show"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-light-show-dark.svg?v=c359c389" /><img src="https://raw.githubusercontent.com/AkilanManivannanak/AkilanManivannanak/main/assets/live/repo-light-show-light.svg?v=c359c389" alt="Tesla Light Show: Fork of Tesla&#x27;s light-show guide for custom xLights shows on Tesla vehicles." width="32%" /></picture></a>
 </p>
 
-<p align="center"><sub>Every card opens its repository. Sorted automatically from each repo's topics, description and README; new repositories appear here within six hours. Recomputed 27 Dec 2026, 14:01 UTC.</sub></p>
+<p align="center"><sub>Every card opens its repository. Sorted automatically from each repo's topics, description and README; new repositories appear here within six hours. Recomputed 27 Dec 2026, 22:39 UTC.</sub></p>
 <!-- CATALOG:END -->
 
 <br/>
@@ -282,7 +282,7 @@ mindmap
 | Repos carrying a description | 34 / 39 |
 | Primary languages | Python (24), HTML (2), Jupyter Notebook (2), Vue (1), Java (1) |
 
-<sub>Recomputed 27 Dec 2026, 14:01 UTC from the GitHub API.</sub>
+<sub>Recomputed 27 Dec 2026, 22:39 UTC from the GitHub API.</sub>
 <!-- STATS:END -->
 
 <br/>
