@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T07:40:42+00:00",
+ "generated": "2026-12-29T20:30:13+00:00",
  "count": 36,
  "domains": [
   {
@@ -132,10 +132,10 @@
    "domain": "agentic",
    "size": 3.28,
    "stars": 1,
-   "kb": 4296,
+   "kb": 5362,
    "lang": "Python",
    "fork": false,
-   "pushed": "2026-12-28",
+   "pushed": "2026-12-29",
    "note": "Compound AI hiring platform: five LangGraph agents with semantic retrieval, PII redaction and fallbacks. p95 4.81 ms.",
    "url": "https://github.com/AkilanManivannanak/talentra_copilot",
    "title": "Talentra Copilot",
@@ -193,7 +193,7 @@
     0,
     0,
     14,
-    1
+    4
    ]
   },
   {
